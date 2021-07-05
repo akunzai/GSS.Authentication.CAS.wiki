@@ -4,7 +4,7 @@
 
 Please make sure the HTTPS connection is [enabled](https://github.com/akunzai/GSS.Authentication.CAS/blob/main/samples/AspNetCoreSample/Startup.cs#L186)
 
-## [How can I support Single Sign-out in cluster-based applications?](#distributed-slo)
+## [How can I support Single Logout (SLO) in cluster-based applications?](#distributed-slo)
 
 You should use distributed cache implementation that can cross-process.
 
